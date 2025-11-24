@@ -1,0 +1,14 @@
+nota1 = float(input("Digite a primeria a nota: "))
+nota2 = float(input("Digite a primeria a nota: "))
+nota3 = float(input("Digite a primeria a nota: "))
+
+media = (nota1+nota2+nota3)/3
+
+if media >= 8:
+    print("Aluno aprovado com excelência! \n A média do aluno é: ",media)
+elif media > 5 and media < 8:
+    print("Aluno em recuperação! ")
+else:
+    print("Aluno reprovado!")
+    
+
